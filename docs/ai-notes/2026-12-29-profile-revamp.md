@@ -31,4 +31,4 @@ The profile page is old and broken: the images no longer load. Can we redesign i
 - The name of the company is left out: it can be found on LinkedIn.
 - Electronics is only a line at the end of the skills. `bt_classic_controller_ship` is mentioned there as a playground, without a link, because the repository is almost empty.
 - `Phonodex` has no icon yet, so it uses `assets/icon-placeholder.svg`. When the icon is ready, add it to `assets` and change the link in the README.
-- Version numbers and downloads are left out on purpose: they would become old.
+- Version numbers are left out on purpose: they would become old. For the downloads see [Downloads from pub.dev](2026-12-30-pub-dev-downloads.md).
